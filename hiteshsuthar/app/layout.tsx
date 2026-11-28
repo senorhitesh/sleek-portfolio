@@ -78,7 +78,7 @@ const jsonLd = [
     jobTitle: "Full-Stack Developer",
     description:
       "yo, I’m Hitesh, an engineer based in India, obsessed in building scalable web products, developer tools, and good design.",
-    image: "/profile.jpeg",
+    image: "/profile.png",
     sameAs: [
       "https://github.com/senorhitesh",
       "https://www.linkedin.com/in/hiteshsutharr",

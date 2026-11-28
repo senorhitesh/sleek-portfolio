@@ -1,7 +1,7 @@
 "use client";
 import { useState, useEffect } from "react";
 import Image from "next/image";
-import displayPicture from "@/public/profile.jpeg";
+import displayPicture from "@/public/profile.png";
 import { getCalApi } from "@calcom/embed-react";
 
 const Profile = () => {
