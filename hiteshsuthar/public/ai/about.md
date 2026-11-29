@@ -13,6 +13,6 @@ yo, I’m Hitesh, an engineer based in India, obsessed in building scalable web 
 
 - Website: https://hiteshsuthar.xyz
 - Email : senorhitesh@gmail.com
-- X : https://x.com/hiteshxdev
+- X : https://x.com/__stwbry
 - Github : https://github.com/senorhitesh
 - LinkedIn : https://www.linkedin.com/in/hiteshsutharr

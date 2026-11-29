@@ -51,7 +51,7 @@ export const metadata: Metadata = {
     description:
       "yo, I’m Hitesh, an engineer based in India, obsessed in building scalable web products, developer tools, and good design.",
     images: ["./og-image.png"],
-    creator: "@hiteshxdev",
+    creator: "@__stwbry",
   },
   robots: {
     index: true,
@@ -82,7 +82,7 @@ const jsonLd = [
     sameAs: [
       "https://github.com/senorhitesh",
       "https://www.linkedin.com/in/hiteshsutharr",
-      "https://x.com/hiteshxdev",
+      "https://x.com/__stwbry",
     ],
     knowsAbout: ["Next.js", "React", "TypeScript", "JavaScript", "Node.js"],
   },
