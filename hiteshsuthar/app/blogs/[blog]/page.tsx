@@ -37,7 +37,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       description:
         "yo, I’m Hitesh, an engineer based in India, obsessed in building scalable web products, developer tools, and good design.",
       images: ["./og-image.png"],
-      creator: "@__stwbry",
+      creator: "@juststrwby",
     },
   };
 }
