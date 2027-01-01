@@ -29,10 +29,10 @@ const About = () => {
           You can reach me at{" "}
           <Link
             className="text-neutral-900   dark:text-neutral-100 font-medium hover:text-neutral-700 dark:hover:text-neutral-300 transition-colors"
-            href="https://x.com/juststrwby"
+            href="https://x.com/0xhitexh"
             target="_blank"
           >
-            @juststrwby
+            @0xhitexh
           </Link>{" "}
           and via{" "}
           <Link
